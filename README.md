@@ -27,8 +27,8 @@ The following hardware and operating system combinations have been tested and co
 
 | Hardware | Operating System | Status |
 |---|---|---|
-| R36S  | (d)Ark4Clone / dArkOSen | Tested |
-| R36H Pro Max  | (d)Ark4Clone / dArkOSen | Tested |
+| R36S  | (d)Ark4Clone / dArkOSen | ✅ Tested |
+| R36H Pro Max  | (d)Ark4Clone / dArkOSen | ✅ Tested |
 | Other RK3326-based handhelds | Compatible ArkOS / dArkOS variants | Untested |
 
 Other RK3326-based handhelds running compatible ArkOS or dArkOS-based operating systems may also work, but have not been tested.
