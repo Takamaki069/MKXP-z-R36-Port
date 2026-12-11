@@ -1,0 +1,9 @@
+Place your RPG Maker XP game files in this folder:
+
+  Game.ini
+  Game.rgssad   (or extracted Data/, Graphics/, Audio/, etc.)
+  Graphics/     (include Standard RTP if needed)
+  Audio/
+
+Then rename GamePort.sh and set PORT_NAME / FOLDER at the top of the script.
+SELECT + START quits (dArkOSen key codes 704+705).
