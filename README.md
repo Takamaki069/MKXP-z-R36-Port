@@ -1,6 +1,6 @@
 # MKXP-z R36 Port
 
-A reusable **mkxp-z base package for running RPG Maker XP games on the R36S**.
+A reusable **mkxp-z base package for running RPG Maker XP games on RK3326-based handhelds**.
 
 This project provides a preconfigured mkxp-z runtime, supporting libraries and a customizable EmulationStation launcher. It is designed to make setting up additional RPG Maker XP game ports easier without having to recreate the engine setup and launcher for every project.
 
@@ -11,7 +11,7 @@ The engine has been tested on the supported hardware and operating systems and h
 ## Features
 
 - Preconfigured mkxp-z runtime.
-- ARM Linux executable for the R36S.
+- ARM Linux executable for RK3326-based handhelds.
 - Bundled runtime libraries.
 - Customizable launcher for individual RPG Maker XP games.
 - Supports game data provided as `Game.rgssad` or extracted folders.
@@ -25,14 +25,17 @@ The engine has been tested on the supported hardware and operating systems and h
 
 The following hardware and operating system combinations have been tested and confirmed working:
 
-| Device | Operating System | Status |
+| Hardware | Operating System | Status |
 |---|---|---|
-| R36S | (d)Ark4Clone / dArkOSen | Tested |
-| R36H Pro Max | (d)Ark4Clone / dArkOSen | Tested |
+| R36S  | (d)Ark4Clone / dArkOSen | Tested |
+| R36H Pro Max  | (d)Ark4Clone / dArkOSen | Tested |
+| Other RK3326-based handhelds | Compatible ArkOS / dArkOS variants | Untested |
+
+Other RK3326-based handhelds running compatible ArkOS or dArkOS-based operating systems may also work, but have not been tested.
 
 ## Examples of Use
 
-This engine has already been used in other R36S porting projects.
+This engine has already been used in other R36 handheld porting projects.
 
 - **Ao Oni R36 Port** – A complete RPG Maker XP game port built using this mkxp-z runtime.
 
@@ -40,8 +43,8 @@ The engine is intended to serve as a reusable foundation for future RPG Maker XP
 
 ## Requirements
 
-- R36S handheld.
-- Compatible operating system listed above.
+- **RK3326-based handheld**, or another compatible device running an ArkOS or dArkOS-based operating system.
+- Compatible Linux environment with EmulationStation and the required input-device support.
 - An RPG Maker XP game.
 - RPG Maker XP RTP, if required by the game.
 - Python 3 for the Select + Start exit shortcut.
@@ -172,7 +175,7 @@ This combination closes the running game and returns you to EmulationStation.
 
 The shortcut is handled by `exitwatch.py`, which monitors the handheld's input devices.
 
-The current implementation uses the following dArkOSen input codes:
+The exit monitor uses the following input codes:
 
 | Button | Input Code |
 |---|---:|
@@ -268,7 +271,7 @@ If neither is available, it falls back to the directory containing the launcher.
 
 **Tested – Working**
 
-The engine has been tested on both supported R36S operating system configurations.
+The engine has been tested on both supported handhelds, running (d)Ark4Clone and dArkOSen.
 
 It has also been used successfully as the runtime foundation for the [Ao Oni R36 Port](https://github.com/Takamaki069/Aooni-R36-Port).
 
